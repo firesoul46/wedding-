@@ -69,7 +69,7 @@ h2.script{font-size:46px;color:var(--gold);margin:6px 0 22px}
   gap:14px;text-align:center;padding:24px;transition:opacity .9s ease,transform .9s ease;
 }
 .splash-names{font-size:clamp(64px,22vw,110px);color:var(--gold);text-shadow:0 0 30px rgba(233,201,120,.4);margin:4px 0 18px}
-.splash-names span{font-size:.5em;color:var(--gold2);padding:0 .1em}
+.splash-names .amp2{font-size:.5em;color:var(--gold2);padding:0 .1em}
 .opened .splash{opacity:0;transform:scale(1.06);pointer-events:none}
 .splash .btn{animation:breathe 2.4s ease-in-out infinite}
 @keyframes breathe{50%{box-shadow:0 0 40px rgba(233,201,120,.6)}}
@@ -149,7 +149,7 @@ h2.script{font-size:46px;color:var(--gold);margin:6px 0 22px}
 .letter-in p{margin-bottom:14px;font-size:19px}
 .letter-in h3{font-size:34px;color:var(--red);margin:6px 0 14px}
 .letter-in .salaam{font-family:var(--cinzel);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
-.letter-in .sign{font-size:38px;color:var(--red);margin:10px 0 4px}
+.letter-in .sign{font-size:clamp(22px,7.6vw,36px);white-space:nowrap;color:var(--red);margin:10px 0 4px}
 .letter .lace{background:radial-gradient(circle at 10px 0,transparent 8px,var(--gold2) 8.6px 9.6px,transparent 10.2px) 0 0/20px 22px repeat-x}
 
 /* ---------- Calendar ---------- */
@@ -213,3 +213,6 @@ h2.script{font-size:46px;color:var(--gold);margin:6px 0 22px}
 .music.playing{animation:breathe 2.4s ease-in-out infinite}
 .music.off{opacity:.7}
 .music.off::after{content:"";position:absolute;left:10px;right:10px;top:50%;height:2px;background:var(--gold);transform:rotate(-45deg)}
+
+/* Clear capital "A" for the name Asif (script fonts make a capital A look like a small a) */
+.cap{font-family:var(--serif);font-style:italic;font-weight:600;font-size:.9em;letter-spacing:.01em}
