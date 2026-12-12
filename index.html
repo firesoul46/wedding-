@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="locked">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Syed Asif weds Sania Begum · Wedding Invitation</title>
+<meta name="description" content="You are warmly invited to the Nikah (19 March 2027) and Valima (21 March 2027) of Syed Asif &amp; Sania Begum.">
+<meta name="theme-color" content="#230408">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Syed Asif weds Sania Begum">
+<meta property="og:description" content="Nikah: 19 March 2027 · Valima: 21 March 2027. Tap to open your invitation.">
+<!-- After publishing, replace the line below with your full link, e.g. https://YOUR-USERNAME.github.io/wedding/og-image.png -->
+<meta property="og:image" content="og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>html.locked,html.locked body{overflow:auto!important;height:auto!important}.curtain,.splash{display:none}.rv{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<!-- Opening: curtains + splash -->
+<div class="curtain l" aria-hidden="true"></div>
+<div class="curtain r" aria-hidden="true"></div>
+<div class="splash">
+  <p class="arabic small">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+  <p class="eyebrow">You are cordially invited</p>
+  <h1 class="script splash-names">Asif <span>&amp;</span> Sania</h1>
+  <button id="openBtn" class="btn" type="button">Open Invitation</button>
+  <p class="hint">Turn your sound off · Tap to open ✦</p>
+</div>
+
+<main>
+
+  <!-- 1. Hero -->
+  <section class="hero">
+    <p class="arabic rv" style="--d:.2s">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+    <p class="tiny rv" style="--d:.4s">In the name of Allah, the Most Gracious, the Most Merciful</p>
+
+    <svg class="arch rv" style="--d:.7s" viewBox="0 0 220 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f8e2a4"/><stop offset="1" stop-color="#b98b3c"/>
+        </linearGradient>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#ff7a45" stop-opacity=".95"/>
+          <stop offset=".55" stop-color="#ff3d2e" stop-opacity=".4"/>
+          <stop offset="1" stop-color="#ff3d2e" stop-opacity="0"/>
+        </radialGradient>
+        <mask id="cres"><rect width="220" height="300" fill="#fff"/><circle cx="121" cy="107" r="22" fill="#000"/></mask>
+      </defs>
+      <ellipse class="pulse" cx="110" cy="272" rx="104" ry="20" fill="url(#glow)"/>
+      <path d="M34 272V122C34 74 86 46 110 10C134 46 186 74 186 122V272" fill="rgba(255,130,90,.07)" stroke="url(#g)" stroke-width="2.5"/>
+      <path d="M48 272V126C48 86 92 60 110 32C128 60 172 86 172 126V272" fill="none" stroke="url(#g)" stroke-width="1" opacity=".7"/>
+      <circle cx="110" cy="112" r="27" fill="url(#g)" mask="url(#cres)"/>
+      <g transform="translate(132 104)" fill="url(#g)"><rect x="-6" y="-6" width="12" height="12"/><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g>
+      <g class="lamp" style="transform-origin:76px 70px">
+        <line x1="76" y1="70" x2="76" y2="150" stroke="#d9b565" stroke-width="1"/>
+        <path d="M68 150h16l3 10-11 20-11-20z" fill="url(#g)"/>
+        <circle cx="76" cy="164" r="14" fill="url(#glow)" opacity=".8"/>
+      </g>
+      <g class="lamp b" style="transform-origin:144px 70px">
+        <line x1="144" y1="70" x2="144" y2="150" stroke="#d9b565" stroke-width="1"/>
+        <path d="M136 150h16l3 10-11 20-11-20z" fill="url(#g)"/>
+        <circle cx="144" cy="164" r="14" fill="url(#glow)" opacity=".8"/>
+      </g>
+    </svg>
+
+    <p class="eyebrow rv" style="--d:1s">Together with their families</p>
+    <h2 class="script gold-text names rv" style="--d:1.2s">Syed Asif</h2>
+    <p class="script amp rv" style="--d:1.4s">&amp;</p>
+    <h2 class="script gold-text names rv" style="--d:1.6s">Sania Begum</h2>
+    <p class="lead rv" style="--d:1.9s">invite you to celebrate their wedding</p>
+    <p class="dates rv" style="--d:2.1s">19 &amp; 21 <span>March</span> 2027</p>
+    <a href="#verse" class="scroll rv" style="--d:2.4s" aria-label="Scroll down">⌄</a>
+  </section>
+
+  <!-- 2. Verse -->
+  <section id="verse">
+    <div class="verse rv">
+      <p class="arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p>
+      <p class="trans">“And among His signs is that He created for you mates from among yourselves, that you may find tranquility in them, and He placed between you love and mercy.”</p>
+      <p class="ref">Surah Ar-Rum · 30:21</p>
+    </div>
+  </section>
+
+  <!-- 3. Envelope + letter -->
+  <section class="letter-sec">
+    <p class="eyebrow rv">A letter for you</p>
+    <h2 class="script rv">Open the envelope</h2>
+
+    <div class="env rv" id="env" role="button" tabindex="0" aria-label="Open the envelope">
+      <div class="back"></div>
+      <div class="paper"><span>Wedding Invitation</span></div>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <div class="seal"><span>A&amp;S</span></div>
+    </div>
+    <p class="hint" id="envHint">Tap the envelope ✦</p>
+
+    <article class="letter" id="letter">
+      <div class="lace"></div>
+      <div class="letter-in">
+        <p class="arabic dark">السلام عليكم ورحمة الله وبركاته</p>
+        <p class="salaam">Assalamu Alaikum Wa Rahmatullahi Wa Barakatuh</p>
+        <h3 class="script">Dear family, friends &amp; neighbours,</h3>
+        <p>With the blessings of Allah <em>subhanahu wa ta’ala</em>, we are delighted to begin our new journey together as husband and wife.</p>
+        <p>It would give us immense happiness to have you join us for our <strong>Nikah</strong> and <strong>Valima</strong>. Your presence and your duas will make our days truly blessed.</p>
+        <p class="sign script">Syed Asif &amp; Sania Begum</p>
+      </div>
+      <div class="lace flip"></div>
+    </article>
+  </section>
+
+  <!-- 4. Save the date -->
+  <section class="cal-sec">
+    <p class="eyebrow rv">Save the date</p>
+    <h2 class="script rv">March 2027</h2>
+    <div class="cal rv" id="cal"></div>
+    <div class="legend rv">
+      <span><i class="dot"></i> 19 · Nikah</span>
+      <span><i class="dot"></i> 21 · Valima</span>
+    </div>
+  </section>
+
+  <!-- 5. Events -->
+  <section class="events">
+    <p class="eyebrow rv">The celebrations</p>
+    <h2 class="script rv">Join us</h2>
+
+    <article class="card rv">
+      <div class="lace"></div>
+      <div class="card-in">
+        <p class="icon">☪</p>
+        <h3>The Nikah</h3>
+        <p class="day">Friday, 19 March 2027</p>
+        <p class="time">After Namaz-e-Jumma</p>
+        <p class="venue">Masjid-e-Bilal</p>
+        <div class="actions">
+          <a class="btn" href="https://maps.app.goo.gl/oKKSX39Zmf3D1sst5" target="_blank" rel="noopener">View on Maps</a>
+          <button class="btn ghost" type="button" data-cal="nikah">Add to Calendar</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card rv">
+      <div class="lace"></div>
+      <div class="card-in">
+        <p class="icon">✦</p>
+        <h3>The Valima</h3>
+        <p class="day">Sunday, 21 March 2027</p>
+        <p class="time">8:00 PM</p>
+        <p class="venue">Kaunain Palace</p>
+        <div class="actions">
+          <a class="btn" href="https://maps.app.goo.gl/sUKkd6YJQ3QSzHEV6?g_st=ac" target="_blank" rel="noopener">View on Maps</a>
+          <button class="btn ghost" type="button" data-cal="valima">Add to Calendar</button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 6. Countdown -->
+  <section class="count-sec">
+    <p class="eyebrow rv">Counting the days</p>
+    <div class="count rv" id="count" aria-live="off">
+      <div><b id="cd">0</b><span>Days</span></div>
+      <div><b id="ch">0</b><span>Hours</span></div>
+      <div><b id="cm">0</b><span>Mins</span></div>
+      <div><b id="cs">0</b><span>Secs</span></div>
+    </div>
+    <p class="done" id="done" hidden>Alhamdulillah, the blessed day has arrived ✦</p>
+  </section>
+
+  <!-- 7. Optional RSVP (shown only if a WhatsApp number is set in script.js) -->
+  <section class="rsvp" id="rsvp" hidden>
+    <p class="eyebrow">Kindly respond</p>
+    <h2 class="script">Will you join us?</h2>
+    <input id="rName" type="text" placeholder="Your name" autocomplete="name">
+    <label><input type="checkbox" id="rNikah" checked> Nikah · 19 March</label>
+    <label><input type="checkbox" id="rValima" checked> Valima · 21 March</label>
+    <button class="btn" id="rBtn" type="button">Confirm on WhatsApp</button>
+  </section>
+
+  <!-- 8. Closing -->
+  <section class="closing">
+    <p class="arabic rv">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+    <p class="trans rv">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p>
+    <p class="script gold-text big rv">Jazakallah Khair</p>
+    <p class="tiny rv">Your presence and duas are the greatest gift.</p>
+    <div class="actions rv">
+      <a class="btn" id="waShare" href="#" target="_blank" rel="noopener">Share on WhatsApp</a>
+      <button class="btn ghost" id="copyLink" type="button">Copy Link</button>
+    </div>
+    <p class="foot rv">Syed Asif &amp; Sania Begum · 2027</p>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
