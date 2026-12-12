@@ -83,6 +83,7 @@ function startReveal() {
 document.getElementById("openBtn").addEventListener("click", () => {
   document.body.classList.add("opened");
   startReveal();
+  startMusic();
   setTimeout(() => document.documentElement.classList.remove("locked"), 1400);
   setTimeout(() => document.querySelectorAll(".curtain,.splash").forEach((e) => e.classList.add("gone")), 3200);
 });
@@ -206,3 +207,33 @@ document.querySelectorAll("[data-cal]").forEach((b) =>
     window.open("https://wa.me/" + CONFIG.rsvpWhatsApp + "?text=" + encodeURIComponent(text), "_blank");
   });
 })();
+
+/* ---------- Background music (optional: add music.mp3 next to index.html) ---------- */
+const bgm = document.getElementById("bgm");
+const musicBtn = document.getElementById("musicBtn");
+let wantMusic = false;
+function setMusicUI(on) {
+  musicBtn.classList.toggle("playing", on);
+  musicBtn.classList.toggle("off", !on);
+}
+function startMusic() {
+  bgm.preload = "auto";
+  bgm.volume = 0;
+  const p = bgm.play();
+  if (!p) return;
+  p.then(() => {
+    wantMusic = true;
+    musicBtn.hidden = false;
+    setMusicUI(true);
+    let v = 0; // gentle fade-in
+    const f = setInterval(() => { v = Math.min(v + 0.04, 0.55); bgm.volume = v; if (v >= 0.55) clearInterval(f); }, 150);
+  }).catch(() => { /* no music file or blocked: stay silent */ });
+}
+musicBtn.addEventListener("click", () => {
+  if (bgm.paused) { bgm.volume = 0.55; bgm.play(); wantMusic = true; setMusicUI(true); }
+  else { bgm.pause(); wantMusic = false; setMusicUI(false); }
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) bgm.pause();
+  else if (wantMusic) bgm.play().catch(() => {});
+});

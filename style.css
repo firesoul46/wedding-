@@ -201,3 +201,15 @@ h2.script{font-size:46px;color:var(--gold);margin:6px 0 22px}
   .curtain{transition-duration:.5s}
   .rv{transition-duration:.3s}
 }
+
+/* ---------- Music button ---------- */
+.music{
+  position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);cursor:pointer;
+  background:rgba(35,4,8,.8);color:var(--gold);font-size:22px;line-height:1;
+  box-shadow:0 0 18px rgba(233,201,120,.3);backdrop-filter:blur(4px);
+}
+.music[hidden]{display:none}
+.music.playing{animation:breathe 2.4s ease-in-out infinite}
+.music.off{opacity:.7}
+.music.off::after{content:"";position:absolute;left:10px;right:10px;top:50%;height:2px;background:var(--gold);transform:rotate(-45deg)}

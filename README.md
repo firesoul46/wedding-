@@ -21,3 +21,10 @@ Open `index.html`, find the `og:image` line and change it to your full link, e.g
   and an optional WhatsApp RSVP number (leave `""` to hide RSVP).
 - `index.html`: the letter wording, the names, the dates.
 - `style.css`: colours are at the top (`--red`, `--gold`, `--cream`).
+
+## Music
+`music.mp3` is already included (a ~91-second nasheed section that loops seamlessly). It starts softly
+when guests tap "Open Invitation", and a small round ♪ button lets them mute/unmute.
+To change the music, replace `music.mp3` with another file of the same name (keep it under ~5 MB).
+If the file is removed, the invite stays silent and the button is hidden.
+Please check that the source track's licence allows this use.
