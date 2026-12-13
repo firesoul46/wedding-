@@ -216,3 +216,7 @@ h2.script{font-size:46px;color:var(--gold);margin:6px 0 22px}
 
 /* Clear capital "A" for the name Asif (script fonts make a capital A look like a small a) */
 .cap{font-family:var(--serif);font-style:italic;font-weight:600;font-size:.9em;letter-spacing:.01em}
+
+.card .dinner{font-style:italic;font-size:21px;color:var(--gold);margin:4px 0 8px}
+.card .dinner.note{font-size:18px;line-height:1.45;padding:0 8px}
+.card .day + .venue{margin-top:10px}
