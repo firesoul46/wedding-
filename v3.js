@@ -5,16 +5,9 @@ const CONFIG = {
   // Optional RSVP via WhatsApp. Number with country code, no + or spaces
   // (India example: "919876543210"). Leave "" to hide the RSVP section.
   rsvpWhatsApp: "",
-  countdownTo: "2027-03-19T00:00:00+05:30",
-  nikah: {
-    title: "Nikah of Syed Asif & Sania Begum",
-    location: "Masjid-e-Bilal",
-    mapUrl: "https://maps.app.goo.gl/oKKSX39Zmf3D1sst5",
-    date: "20270319",
-    note: "After Friday prayers"
-  },
+  countdownTo: "2027-03-21T20:00:00+05:30",
   valima: {
-    title: "Valima of Syed Asif & Sania Begum",
+    title: "Wedding Reception (Valima) of Syed Asif & Sania Begum",
     location: "Kaunain Palace",
     mapUrl: "https://maps.app.goo.gl/sUKkd6YJQ3QSzHEV6?g_st=ac",
     start: "20270321T200000",
@@ -118,15 +111,15 @@ function buildICS(ev, allDay) {
 }
 document.querySelectorAll("[data-cal]").forEach((b) => b.addEventListener("click", () => {
   const k = b.dataset.cal, a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([buildICS(CONFIG[k], k === "nikah")], { type: "text/calendar" }));
+  a.href = URL.createObjectURL(new Blob([buildICS(CONFIG[k], false)], { type: "text/calendar" }));
   a.download = k + ".ics"; document.body.appendChild(a); a.click(); a.remove();
 }));
 
 /* ---------- Share ---------- */
 (function () {
   const url = location.href.split("#")[0];
-  const msg = "You are warmly invited to the wedding of Syed Asif & Sania Begum ✨\n\n" +
-    "Nikah (wedding ceremony): Friday, 19 March 2027, after Friday prayers\nValima (reception): Sunday, 21 March 2027, 8:00 PM\n\n" + url;
+  const msg = "You are warmly invited to the wedding reception of Syed Asif & Sania Begum ✨\n\n" +
+    "Sunday, 21 March 2027, 8:00 PM\nKaunain Palace\n\n" + url;
   document.getElementById("waShare").href = "https://wa.me/?text=" + encodeURIComponent(msg);
   const btn = document.getElementById("copyLink");
   btn.addEventListener("click", async () => {
@@ -142,7 +135,6 @@ document.querySelectorAll("[data-cal]").forEach((b) => b.addEventListener("click
   document.getElementById("rsvp").hidden = false;
   document.getElementById("rBtn").addEventListener("click", () => {
     const name = document.getElementById("rName").value.trim() || "A guest", parts = [];
-    if (document.getElementById("rNikah").checked) parts.push("Nikah (19 March)");
     if (document.getElementById("rValima").checked) parts.push("Valima (21 March)");
     const text = parts.length
       ? "Hello, this is " + name + ". I will be attending: " + parts.join(" & ") + ". Looking forward to it!"
